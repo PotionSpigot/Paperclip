@@ -11,8 +11,8 @@ package com.destroystokyo.paperclip;
 
 import org.apache.commons.compress.compressors.CompressorException;
 import org.apache.commons.io.FileUtils;
-import org.jbsdiff.InvalidHeaderException;
-import org.jbsdiff.Patch;
+import io.sigpipe.jbsdiff.InvalidHeaderException;
+import io.sigpipe.jbsdiff.Patch;
 
 import java.io.File;
 import java.io.FileInputStream;
